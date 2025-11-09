@@ -1,0 +1,10 @@
+@model DeptAssets.Web.Models.Equipment
+
+<h2>@Model.Name</h2>
+<p>Інвентар: @Model.InventoryNumber</p>
+<p>Категорія: @Model.Category.Name</p>
+<p>Локація: @Model.Location.Name</p>
+<p>Статус: @Model.Status</p>
+<p>Дата закупівлі: @Model.PurchasedAt.ToShortDateString()</p>
+
+<a asp-action="Index">Назад</a>

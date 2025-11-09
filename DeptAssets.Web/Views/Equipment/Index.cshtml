@@ -1,0 +1,24 @@
+@model IEnumerable<DeptAssets.Web.Models.Equipment>
+
+<h2>Обладнання кафедри</h2>
+<table class="table">
+  <thead>
+    <tr>
+      <th>Назва</th>
+      <th>Інвентар</th>
+      <th>Категорія</th>
+      <th>Локація</th>
+    </tr>
+  </thead>
+  <tbody>
+  @foreach (var e in Model)
+  {
+    <tr>
+      <td><a asp-action="Details" asp-route-id="@e.Id">@e.Name</a></td>
+      <td>@e.InventoryNumber</td>
+      <td>@e.Category.Name</td>
+      <td>@e.Location.Name</td>
+    </tr>
+  }
+  </tbody>
+</table>
